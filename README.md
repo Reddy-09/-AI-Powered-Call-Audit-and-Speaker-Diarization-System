@@ -62,4 +62,4 @@ This system streamlines call audit processes by automatically generating speaker
 🧾 Author
 
 Kyadhari Sai Deepak Reddy
-🎓 B.Tech in Computer Science & IT | Data Analyst | AI Enthusiast
+
